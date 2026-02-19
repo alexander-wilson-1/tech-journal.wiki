@@ -1,0 +1,3 @@
+In this lab, we were tasked with creating subnets for each division of a company, calculating the first and last usable IPs for each network address. We then set it up in Cisco Packet Tracer and tested it to make sure that all the PCs could ping each other.
+
+For the packet tracer portion of the lab, the thing that gave me the most difficulty was trying to figure out how the PDU worked in simulation mode. I couldn't really figure it out, and was just getting confused, so I ended up just pinging the PCs to show that they could communicate with each other instead.
