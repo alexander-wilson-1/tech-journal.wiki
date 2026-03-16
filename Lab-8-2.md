@@ -1,0 +1,3 @@
+In this lab, we further explored Static Routing in packet tracer. This time, we had to figure out the commands to enable routing ourselves, using what we learned in the previous lab. To enable static routing, you essentially just need to go into the router's CLI, and type "ip route" followed by the network address of the network you are trying to route to, followed by its subnet mask, followed by the IP of the serial port on that router that's connected to your router.
+
+I didn't really run into any issues with this lab, it all worked on the first try for me.
